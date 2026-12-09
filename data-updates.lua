@@ -26,7 +26,6 @@ if mods['hatsune-enrichment-process'] then require("updates.hatsune-enrichment-p
 if mods['heating-coils'] then require("updates.heating-coils"); end
 if mods['Inverted-Quality'] then require("updates.Inverted-Quality"); end
 if mods['James-Oil-Processing'] then require("updates.James-Oil-Processing"); end
-if mods['Krastorio2'] then require("updates.Krastorio2"); end
 if mods['Krastorio2-spaced-out'] then require("updates.Krastorio2-spaced-out"); end
 if mods['lignumis'] then require("updates.lignumis"); end
 if mods['LunarLandings'] then require("updates.LunarLandings"); end

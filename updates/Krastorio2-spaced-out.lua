@@ -1,6 +1,7 @@
 require("SKL");
 
 setI18n(false,'gun','kr-heavy-rocket-launcher','item','k2so');
+setI18n(false,'recipe','kr-heavy-rocket-launcher','item','k2so');
 setI18nR(false,'recipe','kr-casting-imersium-beam','k2so');
 setI18nR(false,'recipe','kr-casting-imersium-gear-wheel','k2so');
 setI18nR(false,'recipe','kr-casting-imersium-plate','k2so');
@@ -30,6 +31,7 @@ setI18nRD(false,'technology','kr-singularity-tech-card','k2so');
 setI18nR(false,'recipe','kr-enriched-rare-metals','k2so');
 setI18nR(false,'recipe','kr-enriched-iron','k2so');
 setI18nR(false,'recipe','kr-enriched-copper','k2so');
+setI18nR(false,'technology','kr-automation-core','k2so');
 
 setI18nRD(false,'technology','kr-planetary-teleporter','k2so');
 setI18nR(true,'technology','fusion-reactor','k2so');

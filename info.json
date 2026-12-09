@@ -1,6 +1,6 @@
 {
   "name": "SimpleKoreanLocale",
-  "version": "0.20.4",
+  "version": "0.20.5",
   "title": "심플한 한글 번역(Simple Korean Locale)",
   "author": "PolarZero",
   "contact": "ls4zti55x@mozmail.com",
@@ -21,6 +21,7 @@
   "(?) electric-grid",
   "(?) equipment-gantry",
   "(?) factoryplanner",
+  "(?) Krastorio2",
   "(?) FactorySearch",
   "(?) informatron",
   "(?) jetpack",

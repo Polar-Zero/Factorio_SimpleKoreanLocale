@@ -16,6 +16,7 @@ setI18nR(false,'technology','kr-automation-core','k2so');
 setI18nR(false,'technology','kr-energy-control-unit','k2so');
 setI18nRD(false,'technology','kr-enriched-ores','k2so');
 setI18nR(false,'technology','kr-fuel','k2so');
+setI18nR(false,'technology','kr-automation-core','k2so');
 setI18nR(false,'technology','kr-lithium-processing','k2so');
 setI18nR(false,'technology','kr-lithium-sulfur-battery','k2so');
 setI18nR(false,'technology','kr-matter-cube','k2so');
