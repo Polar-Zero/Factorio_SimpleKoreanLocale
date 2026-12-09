@@ -1,4 +1,46 @@
 ---------------------------------------------------------------------------------------------------
+Version: 0.20.4
+Date: 2026-12-05
+  # Addtional Notice:
+    - 최근 개인적인 문제로 인해 번역 업데이트가 지연되었던 점 죄송합니다.
+    - 자주 사용하는 모드부터 천천히 업데이트해볼게요
+  # Notice:
+    - 번역 추가 / 수정 / 개선 요청이 필요하다면 별도의 모드를 통해서가 아닌, Github나 모드 포탈 Discussion, 또는 카카오톡 오픈채팅 PolarZero를 통해 자유롭게 요청주시면 빠르게 도와드리겠습니다!
+    - 추후 필요에 따라 다양한 연락 수단을 추가할 예정이 있습니다 :)
+    - 가급적 최신 버전의 모드로 업데이트해주시면 감사하겠습니다.
+    - 모드를 사용해 주셔서 감사드리며, 앞으로도 더욱 개선된 번역으로 보답하겠습니다
+  Mod Translation Added:
+    - Translation for mod 'Even Distribution: Updated' Added
+    - Translation for mod 'Terra Palus (2.1)' Added
+  New Additions:
+    - Translation for mod 'Aquilo - Make Bots Great Again' Added
+    - Translation for mod 'Arcanyx Containment' Added
+    - Translation for mod 'Balance Ammo Damage' Added
+    - Translation for mod 'Balanced Cannon Turret' Added
+    - Translation for mod 'Big wooden pole (continued)' Added
+    - Translation for mod 'Electrolyzer' Added
+    - Translation for mod 'EvenMoreLight' Added
+    - Translation for mod 'Khazul's Separate Rocket Parts for Space Age' Added
+    - Translation for mod 'Kobold Engineer' Added
+    - Translation for mod 'Large Electric Pole' Added
+    - Translation for mod 'Midnighttigger's Library' Added
+    - Translation for mod 'More Fish' Added
+    - Translation for mod 'Pretty Frozeta' Added
+    - Translation for mod 'Quality Rocket Parts' Added
+    - Translation for mod 'RAZI Library' Added
+    - Translation for mod 'Return Inserter' Added
+    - Translation for mod 'Rocket 100' Added
+    - Translation for mod 'Secretarybird Engineer' Added
+    - Translation for mod 'sen.weather' Added
+    - Translation for mod 'Ships Of Fools' Added
+    - Translation for mod 'Space Distance Scaling' Added
+    - Translation for mod 'Tenebris plants retexture' Added
+    - Translation for mod 'Tintrifuge' Added
+    - Translation for mod 'Unlock Rocket Parts' Added
+  Translation Updated/Fixed:
+    - Translation for mod 'Overloaded Trains' Updated
+    - Translation for mod 'PlanetsLib' Updated
+---------------------------------------------------------------------------------------------------
 Version: 0.20.3
 Date: 2026-11-28
   # Addtional Notice:
