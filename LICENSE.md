@@ -13,6 +13,5 @@ Exceptions to the no modification rule include:
     Minor bug fixes/tweak for compatibility reasons, such as altering the dependencies line in info.json to force a load order in a modpack.
     Config - Any config.lua file may be edited and freely redistributed by itself.
 
-Any further modifications, such as changing values of entities/recipes in my mods should be done externally in another mod. If you would like to use any extracts from this mod in your own, please talk to me about it first.
-
+Any further modifications, such as changing values of entities/recipes in my mods should be done externally in another mod. You may not include or redistribute any part of this mod's code or localization data, whether modified or unmodified, as part of another mod without my prior written permission.
 The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
