@@ -1,14 +1,61 @@
 ---------------------------------------------------------------------------------------------------
-Version: 0.20.5
-Date: 2026-12-09
+Version: 0.20.6
+Date: 2026-12-11
   # Addtional Notice:
-    - 최근 개인적인 문제로 인해 번역 업데이트가 지연되었던 점 죄송합니다.
-    - 자주 사용하는 모드부터 천천히 업데이트해볼게요
+    - 자주 사용되는 모드부터 천천히 업데이트를 진행하고 있습니다.
   # Notice:
     - 번역 추가 / 수정 / 개선 요청이 필요하다면 별도의 모드를 통해서가 아닌, Github나 모드 포탈 Discussion, 또는 카카오톡 오픈채팅 PolarZero를 통해 자유롭게 요청주시면 빠르게 도와드리겠습니다!
     - 추후 필요에 따라 다양한 연락 수단을 추가할 예정이 있습니다 :)
     - 가급적 최신 버전의 모드로 업데이트해주시면 감사하겠습니다.
     - 모드를 사용해 주셔서 감사드리며, 앞으로도 더욱 개선된 번역으로 보답하겠습니다
+  Changes:
+    - Updated LICENSE.md
+    - LICENSE.md를 업데이트했습니다.
+  Mod Translation Added:
+    - Translation for mod 'Biological Machines: Planet Balack' Added
+    - Translation for mod 'Crystalline Library' Added
+    - Translation for mod 'Frozeta: Nuclear Winter' Added
+    - Translation for mod 'LTN Manager' Added
+    - Translation for mod 'Nexus Bosses' Added
+    - Translation for mod 'Orbital Catapult' Added
+    - Translation for mod 'Razi More Asteroids' Added
+    - Translation for mod 'Void Processing (2.1)' Added
+  New Additions:
+    - Translation for mod 'Biological Machines: Core' Added
+    - Translation for mod 'Biological Machines: K2 Assets' Added
+    - Translation for mod 'Biological Machines: Reinforced Wall' Added
+    - Translation for mod 'Biological Machines: Warp Drive' Added
+    - Translation for mod 'Bradythehuman's Promethium Belts' Added
+    - Translation for mod 'Combustion Furnace' Added
+    - Translation for mod 'Explosive Biters K2 Compatibility' Added
+    - Translation for mod 'Frost Biters K2 Compatibility' Added
+    - Translation for mod 'Heating Conductor' Added
+    - Translation for mod 'Heavy Gun Turret - Krastorio 2 compatibility' Added
+    - Translation for mod 'K2SO Cubium Compatibility+' Added
+    - Translation for mod 'Krastorio 2 - air purifier helper (2.1)' Added
+    - Translation for mod 'Krastorio 2 Imersite Asteroids' Added
+    - Translation for mod 'Maglev Rails' Added
+    - Translation for mod 'Mech Armor Expanded (MK2 - MK4)' Added
+    - Translation for mod 'Nexus Threat' Added
+    - Translation for mod 'No Timed Spoilage' Added
+    - Translation for mod 'Razi Rocket Reusability' Added
+    - Translation for mod 'Rocket Turrets Upgraded' Added
+    - Translation for mod 'SA Nuclear Juggernaut' Added
+    - Translation for mod 'SA-Juggernaut' Added
+    - Translation for mod 'Space Platform Hub MK2' Added
+    - Translation for mod 'The Manufactury' Added
+    - Translation for mod 'Toxic Biters K2 Compatibility' Added
+    - Translation for mod 'Various Asteroid Grabbers' Added
+    - Translation for mod 'Various Cargo Bays' Added
+    - Translation for mod 'Whistle Stop Revived' Added
+  Translation Updated/Fixed:
+    - Translation for mod 'Aegis & Bellicos' Updated
+    - Translation for mod 'Panglia Planet' Partly Updated
+    - Translation for mod 'Paracelsin' Updated
+    - Translation for mod 'Razi Protocol' Updated
+---------------------------------------------------------------------------------------------------
+Version: 0.20.5
+Date: 2026-12-09
   Mod Translation Added:
     - Translation for mod 'Razi Protocol' Added
   New Additions:
@@ -38,14 +85,6 @@ Date: 2026-12-09
 ---------------------------------------------------------------------------------------------------
 Version: 0.20.4
 Date: 2026-12-05
-  # Addtional Notice:
-    - 최근 개인적인 문제로 인해 번역 업데이트가 지연되었던 점 죄송합니다.
-    - 자주 사용하는 모드부터 천천히 업데이트해볼게요
-  # Notice:
-    - 번역 추가 / 수정 / 개선 요청이 필요하다면 별도의 모드를 통해서가 아닌, Github나 모드 포탈 Discussion, 또는 카카오톡 오픈채팅 PolarZero를 통해 자유롭게 요청주시면 빠르게 도와드리겠습니다!
-    - 추후 필요에 따라 다양한 연락 수단을 추가할 예정이 있습니다 :)
-    - 가급적 최신 버전의 모드로 업데이트해주시면 감사하겠습니다.
-    - 모드를 사용해 주셔서 감사드리며, 앞으로도 더욱 개선된 번역으로 보답하겠습니다
   Mod Translation Added:
     - Translation for mod 'Even Distribution: Updated' Added
     - Translation for mod 'Terra Palus (2.1)' Added

@@ -1,6 +1,7 @@
 require("SKL");
 
 setI18n(false,'gun','kr-heavy-rocket-launcher','item','k2so');
+setI18n(false,'recipe','kr-heavy-rocket-launcher','item','k2so');
 setI18nR(false,'recipe','kr-casting-imersium-beam','k2so');
 setI18nR(false,'recipe','kr-casting-imersium-gear-wheel','k2so');
 setI18nR(false,'recipe','kr-casting-imersium-plate','k2so');
