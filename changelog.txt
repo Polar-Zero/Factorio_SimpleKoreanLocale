@@ -1,6 +1,6 @@
 ---------------------------------------------------------------------------------------------------
-Version: 0.20.6
-Date: 2026-12-11
+Version: 0.20.7
+Date: 2026-12-18
   # Addtional Notice:
     - 자주 사용되는 모드부터 천천히 업데이트를 진행하고 있습니다.
   # Notice:
@@ -8,6 +8,48 @@ Date: 2026-12-11
     - 추후 필요에 따라 다양한 연락 수단을 추가할 예정이 있습니다 :)
     - 가급적 최신 버전의 모드로 업데이트해주시면 감사하겠습니다.
     - 모드를 사용해 주셔서 감사드리며, 앞으로도 더욱 개선된 번역으로 보답하겠습니다
+  Changes:
+    - Updated LICENSE.md
+    - LICENSE.md를 업데이트했습니다.
+  New Additions:
+    - Translation for mod 'Dimensional Engineering - Automation' Added
+    - Translation for mod 'Dimensional Engineering - Battlefield' Added
+    - Translation for mod 'Dimensional Engineering - Compatibility' Added
+    - Translation for mod 'Dimensional Engineering - Core' Added
+    - Translation for mod 'Dimensional Engineering - Enemies' Added
+    - Translation for mod 'Dimensional Engineering - Energy' Added
+    - Translation for mod 'Dimensional Engineering - Equipment' Added
+    - Translation for mod 'Dimensional Engineering - Infinite Research' Added
+    - Translation for mod 'Dimensional Engineering - Logistics' Added
+    - Translation for mod 'Dimensional Engineering - Mining' Added
+    - Translation for mod 'Dimensional Engineering - Modules' Added
+    - Translation for mod 'Dimensional Engineering - Nuclear' Added
+    - Translation for mod 'Dimensional Engineering - Quality' Added
+    - Translation for mod 'Dimensional Engineering - Resources' Added
+    - Translation for mod 'Dimensional Engineering - Space Age' Added
+    - Translation for mod 'Dimensional Engineering - Storage' Added
+    - Translation for mod 'Dimensional Engineering - Trains' Added
+    - Translation for mod 'Dimensional Engineering - Transport' Added
+    - Translation for mod 'Dimensional Engineering - Vehicles' Added
+    - Translation for mod 'Dimensional Engineering - Yeters' Added
+    - Translation for mod 'Dynamic Platform Lighting' Added
+    - Translation for mod 'Focused gun turret' Added
+    - Translation for mod 'Mad-Faxtorio' Added
+    - Translation for mod 'Unloading bay range technology' Added
+  Translation Updated/Fixed:
+    - Translation for mod 'Aegis & Bellicos' Updated
+    - Translation for mod 'Fluid Level Indicator' Updated
+    - Translation for mod 'Iridescent Industry' Updated
+    - Translation for mod 'Muria' Updated
+    - Translation for mod 'Null's K2SO Tweaks' Updated
+    - Translation for mod 'Planetaris: Hyarion' Updated
+    - Translation for mod 'Rabbasca underground' Updated
+    - Translation for mod 'Razi Protocol' Updated
+    - Translation for mod 'Sea Block' Updated
+    - Translation for mod 'TFMG: The Factory Must Grow' Updated
+---------------------------------------------------------------------------------------------------
+Version: 0.20.6
+Date: 2026-12-11
   Changes:
     - Updated LICENSE.md
     - LICENSE.md를 업데이트했습니다.

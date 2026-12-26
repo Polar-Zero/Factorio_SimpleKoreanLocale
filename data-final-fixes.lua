@@ -13,3 +13,4 @@ if mods['castra-krastorio-compatibility-plus'] then require("updates.castra-kras
 if mods['paracelsin-krastorio-compatibility-plus'] then require("updates.paracelsin-krastorio-compatibility-plus"); end
 if mods['corrundum-krastorio-compatibility-plus'] then require("updates.corrundum-krastorio-compatibility-plus"); end
 if mods['secretas-krastorio-compatibility-plus'] then require("updates.secretas-krastorio-compatibility-plus"); end
+if mods['rubia-krastorio-compatibility-plus'] then require("updates.rubia-krastorio-compatibility-plus"); end

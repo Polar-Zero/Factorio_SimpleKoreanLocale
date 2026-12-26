@@ -14,7 +14,6 @@
 5dim_compatibility
 5dim_core
 5dim_enemies
-5dim_enemies
 5dim_energy
 5dim_equipment
 5dim_infiniteresearch
@@ -256,6 +255,7 @@ beacon-interface
 beaver
 behemoth-enemies
 bellicos-and-aegis
+bellicos-and-aegis-assets
 Belt_Glow
 belt-balancer-2
 belt-quality
@@ -325,6 +325,12 @@ biochemistry
 BiodomeIndustries
 biolabs-in-space
 BiolabsNeedNutrients
+biological-machines-core
+biological-machines-k2-assets
+biological-machines-planet-balack
+biological-machines-promethium-belts
+biological-machines-reinforced-wall
+biological-machines-warp-drive
 bioprocessing-tab
 biouranium
 birdengineer
@@ -444,6 +450,7 @@ casino
 casting
 casting_plant
 castra
+castra-krastorio-compatibility-plus
 castra-prime
 castra-prime-assets
 celestial-weather
@@ -500,6 +507,7 @@ CoalOil
 CoalToWood
 Cobalt2
 Cold_biters
+Cold_biters_K2_compatibility
 ColonyBuilder
 color_whole_train
 color-coded-pipe-planner
@@ -544,8 +552,10 @@ ContrastSignals
 control-your-rods
 CopyPasteModules
 corrundum
+corrundum-krastorio-compatibility-plus
 Cosmic-Social-Distancing
 cr-commons
+cr-commons-2
 cr-extras
 crafting-efficiency-2
 crafting-queue-enhancements
@@ -554,6 +564,7 @@ creative-mod
 creative-mode
 crushing-industry
 crymora_graphics
+Crystalline-Library
 crystara_graphics
 cubium
 cupric-asteroids
@@ -623,6 +634,27 @@ Diggs
 dim_lamps
 dimension-warp
 dimensional_depot
+dimensional-engineering-autofill
+dimensional-engineering-automation
+dimensional-engineering-battlefield
+dimensional-engineering-compatibility
+dimensional-engineering-core
+dimensional-engineering-enemies
+dimensional-engineering-energy
+dimensional-engineering-equipment
+dimensional-engineering-infinite-research
+dimensional-engineering-logistics
+dimensional-engineering-mining
+dimensional-engineering-modules
+dimensional-engineering-nuclear
+dimensional-engineering-quality
+dimensional-engineering-resources
+dimensional-engineering-space-age
+dimensional-engineering-storage
+dimensional-engineering-trains
+dimensional-engineering-transport
+dimensional-engineering-vehicles
+dimensional-engineering-yeters
 diode-combinator
 Disable_vanilla_spoilage
 disable-radar-exploration
@@ -637,6 +669,7 @@ DisplayPlatesForked
 distant-misfires
 diurnal-dynamics
 diverse-external-rocket-parts
+diverse-rockets
 Diversitree
 DivOresity
 DNF-music
@@ -654,6 +687,7 @@ drilly
 drone-battery-upgrade
 dune_navigator
 dw-frozen-reaches
+dynamic_platform_lighting
 dynamic-train-stop-naming
 dyson-sphere
 Dyson-Sphere-Program-Lib
@@ -747,6 +781,7 @@ even-distribution-updated
 even-more-text-plates-2_0
 even-pickier-dollies
 EvenDistributionLite
+EvenMoreLight
 events-logger
 everything-spoilage
 EverythingOnNauvis
@@ -772,6 +807,7 @@ ExpensiveWorkerStorage
 Exploration__Vehicle
 Explosive Excavation
 Explosive_biters
+Explosive_biters_K2_compatibility
 Explosive_RC_Car
 ExplosiveSpoilage
 export-researched-technologies
@@ -824,6 +860,8 @@ factorio2-thomas-the-tank-engine
 factoriolab-export
 factoriopedia-extended
 factorioplus
+factorioplus-assets-turrets
+factorioplus-assets-vehicles
 FactorioWorldUpdated
 factorissimo-2
 factorissimo-2-notnotmelon
@@ -921,6 +959,7 @@ freezer
 Fridge
 frozen-factory
 FrozenFood
+frozeta-nuclear-winter
 fruit
 fruitProcessingProductivity
 ftl-music
@@ -1007,6 +1046,7 @@ heat-processing
 heat-sensor
 heating-coils
 heavy_gun_turret
+heavy-gun-turret-k2-compat
 heavy-trucks-hd
 heavy-trucks-hd-part-1
 heavy-trucks-hd-part-2
@@ -1041,6 +1081,7 @@ icon-badges
 id-like-cliff-explosives-on-nauvis-please
 Igrys
 Imbalance
+Imersite-Asteroids
 improvement-loaders
 IndustrialRevolution3Assets1
 IndustrialRevolution3Assets2
@@ -1121,7 +1162,10 @@ k2-steel-pipes
 k2-wind-turbine
 K2MatterGroup
 k2so-assets
+k2so-cubium-compatibility-fork
 k2so-rats-fixes
+k2so-thruster-fix
+k2so-void
 KetsRadars
 khaosbioprocessinggroup
 khaoslib
@@ -1182,6 +1226,7 @@ kj_xb35
 kny-fuels
 koboldengineer
 korone-character
+kr-air-purifier-helper-updated
 krastorio-aai-loaders-compact
 Krastorio2
 Krastorio2-sound-fix
@@ -1323,6 +1368,7 @@ LTN_Combinator_Modernized
 LTN-GasStation
 ltn-space-exploration
 ltn-train-info
+LtnManager
 Lubricantless_Blue_Belts
 lubrication_tower
 lunar_legacy
@@ -1338,9 +1384,11 @@ m-rpg_items
 m-spell-pack
 machine-upgrades
 MachineSpeedMultiplier
+Mad-Faxtorio
 maft
 magic-quality-chest
 magic-science-chest
+maglev-straightaways
 Mammoth-MK3
 manganese
 manifold-pumps
@@ -1348,6 +1396,7 @@ ManisBetterStatistics
 ManisBossDemolisher
 manual-inventory-sort
 Manual-Mining-Productivity
+manufactury
 map-tag-generator
 mapshot
 maraxsis
@@ -1362,6 +1411,7 @@ matts-lib
 MaxRateCalculator
 MazeWall_2
 mbp-pro
+mech-armor-expanded
 mecha-start
 Mechanicus
 MechanicusMiniMAX
@@ -1387,6 +1437,7 @@ miku
 miku-bikini-swimsuit
 miku-pink-dream
 Milestones
+MilitaryMK2SciencePack
 mimi-graphics
 mine-factory
 minecraft
@@ -1492,7 +1543,9 @@ NewGirlCharacterHR-fork
 newly-constructed-machines-wait-for-their-modules
 newsletter-for-mods-made-by-quezler
 Nexus
+nexus-bosses
 Nexus-Graphics
+Nexus-Threat
 nice-try-train
 nice-try-train-2
 NicerFuelGlow-Fixed
@@ -1526,6 +1579,7 @@ not-enough-parameters
 notepad
 nothing_is_to_heavy
 notice-me-senpai
+NoTimedSpoilage
 NovasUltimateBelts
 Noxys_Deep_Core_Mining_Tweak
 Noxys_Extra_Settings_Info
@@ -1566,6 +1620,7 @@ omnimatter_science
 omnimatter_water
 omnimatter_wood
 onlyGleba
+orbital-cannon
 orbital-transfer
 OrbitalIonCannon
 OrbitalIonCannon-Battery
@@ -1591,6 +1646,7 @@ panglia_planet
 panglia_planet_assets
 Paracelsin
 Paracelsin-Graphics
+paracelsin-krastorio-compatibility-plus
 parallel-piping
 passive-power-combinators
 PasteMoreLogisticSettings
@@ -1613,6 +1669,7 @@ Piety
 pikachu
 pipe_plus
 Pipebelts
+PipeVisualizer-2-1-Support
 PipeVisualizer-Updated
 pirateship
 PlaceableOffGrid
@@ -1621,6 +1678,7 @@ planet_erimos_prime
 planet-akularis
 planet-arrakis
 planet-crucible
+planet-crucible-assets
 planet-ferrum
 planet-froodara
 planet-gerkizia
@@ -1652,6 +1710,7 @@ PlanetAthos
 planets-have-flow-statistics-for-their-cargo-pods
 PlanetShortcuts
 PlanetsLib
+PlanetsLib-orbit-graphics
 PlanetsLibTiers
 plasma_crafter
 plasma_handling
@@ -1688,6 +1747,7 @@ power-grid-comb
 power-grid-comb-chasemuss-fork
 power-grid-comb-optimizer
 power-propagation
+powered-machine
 powerful-laser-turret
 PowerMultiplier
 PowerPole24
@@ -1734,6 +1794,7 @@ quality-heat-pipes
 quality-holmium-ore-returns-more-holmium-solution
 quality-madness
 quality-processing
+quality-rocket-parts
 quality-se
 quality-seeds
 quality-seeds-fork
@@ -1783,6 +1844,9 @@ rapid-belts-t4
 RateCalculator
 raven_mk2
 razi_lib
+razi-more-asteroids
+razi-protocol
+razi-rocket-reusability
 rcu-restored
 rd-antidark
 real-industrial-chemistry
@@ -1913,6 +1977,8 @@ rusty-locale
 rz-consistent_underground_belts
 SA-AtomicTank
 SA-Humvee
+SA-Juggernaut
+SA-Nuclear-Juggernaut
 sa-repair-turret
 sa-science-packs
 SA-Scorpion
@@ -1921,6 +1987,7 @@ SafeAFK
 SafetyNukeLauncher
 Salis_space_age_pack
 SaltedFish
+SAMidgameNerf
 Sane-Concrete-2
 sbUnlimitedDeconstruction
 ScalingScienceCounts
@@ -1973,14 +2040,17 @@ se-ssa-i
 SeaBlock
 seablock-mining
 seablock-mining-tz
+SeaBlock21
 SeaBlockContinued
 SeaBlockContinued-SCT
 SeaBlockMetaPack
+SeaBlockMetaPack21
 SeaBlockPack
 SeaBlockProductivity
 SeaBlockWanne
 SearchlightAssault
 secretas
+secretas-krastorio-compatibility-plus
 secretas-orbit-patch
 SeeThisSnowball
 sei-biochamber
@@ -1998,6 +2068,7 @@ sei-spoilage
 sei-stack-inserters
 sei-tesla-turret
 sei-turbo-belts
+sen-weather
 sensible-deconstruction
 sentient_spiders
 serotonin-overhaul
@@ -2011,6 +2082,7 @@ Shield-FX
 shield-generators
 shield-projector
 shipping-containers
+ships_of_fools
 short-railgun-animation
 shortwave
 shortwave_fix
@@ -2046,13 +2118,17 @@ skewer_planet_vesta_assets
 skewer_planet_vesta_assets_2
 skewer_shattered_planet
 skewer_shattered_planet_assets
+skewer_shattered_planet_assets_2
+skewer-combustion-furnace
 skewer-electrolyzer
+skewer-heating-conductor
 skewer-yvonne
 skins-factored
 skip-hours
 skys-SA-simplified
 slipstacks
 slowdownconcrete
+slp-dyson-sphere-legacy
 slp-dyson-sphere-reworked
 slp-dyson-sphere-reworked-fork
 slp-dyson-sphere-reworked-jsquared
@@ -2069,6 +2145,7 @@ smooth-trains
 smooth-trains-fluid-wagon
 snouz_better_asteroid_collector
 snouz_better_substation
+snouz_long_electric_gun_turret
 snouz_space_platform_hull
 snouz-big-accumulator
 snouz-big-solar-panel
@@ -2099,6 +2176,7 @@ sonaxaton-infinite-resources
 SourceSinkPushPull
 space_age_custom_map_by_overload127
 space_age_galore
+space_platform_hub
 Space_trains
 space-age-adjustments
 Space-Age-Hardcore-Mode
@@ -2281,6 +2359,7 @@ TostsChests
 total-combat-overhaul
 toxaris_graphics
 Toxic_biters
+Toxic_biters_K2_compatibility
 train-loader
 train-log
 train-speed-limits
@@ -2347,12 +2426,14 @@ unlimited-quality
 Unlimited-Resources-Oil-Refresh-Cargo-Ship-Compat
 UnlimitedProductivity
 UnlimitedProductivityFork
+Unloading_Bay_Range_Tech
 unlock-rocket-parts
 upcycler
 upcycler-planner
 Updated_Construction_Drones
 upgradable-electric-furnace
 upgradeable-quality
+upgraded-rocket-turrets
 UpliftingMusic
 UPSFriendlyNixieTubeDisplay
 uranium_geiger
@@ -2365,6 +2446,8 @@ valves
 valves-lib
 vanilla_galore_continued
 vanilla-loaders-hd
+Various_Asteroid_Grabbers
+Various_Cargo_Bays
 vehicle-corpses
 vehicle-wagon-graphics
 VehicleBalancing
@@ -2394,6 +2477,7 @@ Voidcraft
 voidcraft-planetary-compatibility
 voidcraft-qualitymaxxing
 VoidcraftQualityRunes
+VoidProcessing-Updated
 vp-scale
 vtk-armor-reach
 vtk-cannon-turret
@@ -2424,6 +2508,7 @@ what-items-do-i-have
 whats_a_spoilage
 whats_a_spoilage_bacteria_recipes
 WhereIsMyBody
+WhistleStopRevived
 wickerbeast
 wide-aai-chests
 wide-containers-assets
